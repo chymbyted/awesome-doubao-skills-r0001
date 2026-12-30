@@ -24,3 +24,11 @@ Third-party skill listings
 [Skill 仓库](https://github.com/chymbyted/skill-r0001-p73)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0001-p73/releases/latest/download/skill.zip)
+
+## alert-triage-kit
+
+本地安全告警初筛助手：读取终端平台导出的告警清单，按严重级别输出摘要并标注可疑特征，辅助完成告警研判。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0001-p83)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0001-p83/releases/latest/download/skill.zip)

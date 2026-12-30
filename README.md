@@ -40,3 +40,11 @@ Third-party skill listings
 [Skill 仓库](https://github.com/chymbyted/skill-r0001-p108)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0001-p108/releases/latest/download/skill.zip)
+
+## frontend-design
+
+Guidance for distinctive, intentional visual design when building new UI or reshaping an existing page: aesthetic direction, typography and layout choices.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0001-p137)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0001-p137/releases/latest/download/skill.zip)

@@ -48,3 +48,11 @@ Guidance for distinctive, intentional visual design when building new UI or resh
 [Skill 仓库](https://github.com/chymbyted/skill-r0001-p137)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0001-p137/releases/latest/download/skill.zip)
+
+## api-doc-builder
+
+把 JSON 格式的接口定义整理成自包含 HTML API 参考文档的技能：按模块分组列出接口的方法、路径、参数、返回结构和错误码，文末附数据结构速查表。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0001-p157)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0001-p157/releases/latest/download/skill.zip)

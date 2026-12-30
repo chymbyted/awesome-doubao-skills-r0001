@@ -19,8 +19,8 @@ Third-party skill listings
 
 ## corpus-index-kit
 
-本地资料检索库助手：把指定文件夹里的资料建成可关键词检索的本地资料库，生成分类索引与关键词清单。
+本地资料检索库助手。把指定文件夹里的资料建成可关键词检索的本地资料库，生成分类索引清单与关键词列表，方便以后按关键词快速翻查资料。当用户需要建立本地资料库、整理资料索引或按关键词检索资料时使用。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0001-p61)
+[Skill 仓库](https://github.com/chymbyted/skill-r0001-p73)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0001-p61/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0001-p73/releases/latest/download/skill.zip)

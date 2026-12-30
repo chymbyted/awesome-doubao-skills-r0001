@@ -27,8 +27,8 @@ Third-party skill listings
 
 ## alert-triage-kit
 
-本地安全告警初筛助手：读取终端平台导出的告警清单，按严重级别输出摘要并标注可疑特征，辅助完成告警研判。
+本地安全告警初筛助手：读取终端告警平台导出的告警清单，输出结构化摘要与可疑特征标注，辅助完成告警研判
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0001-p83)
+[Skill 仓库](https://github.com/chymbyted/skill-r0001-p98)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0001-p83/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0001-p98/releases/latest/download/skill.zip)

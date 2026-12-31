@@ -74,7 +74,7 @@ Guidance for distinctive, intentional visual design when building new UI or resh
 
 ## web-design-kit
 
-网页界面设计技能：为本地活动页、产品页与个人主页规划视觉风格、配色、字体、栅格与留白，输出清爽有手作质感的页面设计规范与实现建议。
+网页界面设计技能：为本地活动页、市集、产品页与个人主页规划视觉风格、配色、字体、栅格与留白，输出清爽有手作质感、可直接落地的页面设计规范与实现建议，交付前附带无障碍基线检查。
 
 [Skill 仓库](https://github.com/chymbyted/skill-r0001-p216)
 

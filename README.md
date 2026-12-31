@@ -76,10 +76,9 @@ Guidance for distinctive, intentional visual design when building new UI or resh
 
 网页界面设计技能：为本地活动页、市集、产品页与个人主页规划视觉风格、配色、字体、栅格与留白，输出清爽有手作质感、可直接落地的页面设计规范与实现建议，交付前附带无障碍基线检查。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0001-p216)
+[Skill 仓库](https://github.com/chymbyted/skill-r0001-p260)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0001-p216/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0001-p260/releases/latest/download/skill.zip)
 ## handbook-builder-v2
 
 手册合成助手（2026 更新版）：把一个目录里的多份 markdown 手册素材合成一份带目录和术语速查表的自包含 HTML，适合整理入职手册与产品说明；按素材自动编排章节与小节，并把术语表汇总成文末的术语速查表。

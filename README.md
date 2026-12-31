@@ -94,3 +94,11 @@ Guidance for distinctive, intentional visual design when building new UI or resh
 [Skill 仓库](https://github.com/chymbyted/skill-r0001-p283)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0001-p283/releases/latest/download/skill.zip)
+
+## store-audit-kit
+
+门店巡检汇总技能：读入巡检记录与门店清单，按统一评分口径折算得分与评级，输出 巡检汇总.md 与 scores.json，供区域督导做季度复盘与看板取数。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0001-p299)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0001-p299/releases/latest/download/skill.zip)

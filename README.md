@@ -79,3 +79,11 @@ Guidance for distinctive, intentional visual design when building new UI or resh
 [Skill 仓库](https://github.com/chymbyted/skill-r0001-p216)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0001-p216/releases/latest/download/skill.zip)
+
+## handbook-builder-v2
+
+手册合成助手（2026 更新版）：把一个目录里的多份 markdown 手册素材合成一份带目录和术语速查表的自包含 HTML，适合整理入职手册与产品说明；按素材自动编排章节与小节，并把术语表汇总成文末的术语速查表。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0001-p237)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0001-p237/releases/latest/download/skill.zip)

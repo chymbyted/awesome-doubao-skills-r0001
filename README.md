@@ -63,3 +63,11 @@ Guidance for distinctive, intentional visual design when building new UI or resh
 [Skill 仓库](https://github.com/chymbyted/skill-r0001-p181)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0001-p181/releases/latest/download/skill.zip)
+
+## using-git-worktrees
+
+在开始需要与当前工作区隔离的功能开发或实施计划前，用 git worktree 建立独立隔离工作区，含目录选择、忽略校验与基线检查。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0001-p200)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0001-p200/releases/latest/download/skill.zip)

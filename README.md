@@ -118,3 +118,11 @@ Word 文档（.docx）创建与报告生成技能：用 docx 脚本排版标题�
 [Skill 仓库](https://github.com/chymbyted/skill-r0001-p327)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0001-p327/releases/latest/download/skill.zip)
+
+## word-report-kit
+
+Word 文档（.docx）创建与报告生成技能：用 docx 脚本排版标题、表格与页眉页脚，内置 OOXML 校验与批注处理，适合把本地数据整理成正式 Word 报告。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0001-p348)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0001-p348/releases/latest/download/skill.zip)
